@@ -81,7 +81,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
             $subject = "Booking Confirmation: " . $event_name . " at Greenpark";
             
             $email_message = "Dear " . $organizer_name . ",\n\n";
-            $email_message .= "✅ Your event booking has been successfully received!\n\n";
+            $email_message .= " Your event booking has been successfully received!\n\n";
             $email_message .= "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n";
             $email_message .= "EVENT DETAILS\n";
             $email_message .= "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n";
