@@ -547,8 +547,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <h7 class="fw-bold">Contact Information</h7>
                     <ul class="list-unstyled">
                         <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-warning"></i> P.O. Box 78 – 90-300 Wote, Makueni</li>
-                        <li class="mb-2"><i class="fas fa-phone me-2 text-warning"></i> 0795717885</li>
-                        <li class="mb-2"><i class="fas fa-mobile-alt me-2 text-warning"></i> 0780717885</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2 text-warning"></i> 0703125815</li>
+                        <li class="mb-2"><i class="fas fa-mobile-alt me-2 text-warning"></i> 0703125815</li>
                         <li class="mb-2"><i class="fas fa-envelope me-2 text-warning"></i> info@makueni.go.ke</li>
                     </ul>
                 </div>
