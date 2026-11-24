@@ -959,7 +959,7 @@ $hero_backgrounds = [
             <div class="hero-content">
                 <div class="container">
                     <span class="badge bg-warning text-dark mb-3 px-3 py-1 rounded-pill">
-                        <i class="fas fa-map-marker-alt me-1"></i> Official County Government Initiative
+                        <i class="fas fa-map-marker-alt me-1"></i> Official County Government web site
                     </span>
                     <h1>Welcome to <span style="color: #FFD700;">Makueni County</span><br>Innovation Hub</h1>
                     <p class="lead">Empowering innovators, entrepreneurs, and tech enthusiasts to transform ideas into reality.</p>
@@ -1068,7 +1068,7 @@ $hero_backgrounds = [
             <div class="container">
                 <div class="text-center mb-5">
                     <h2 class="fw-bold" style="color: #1a5c3a;"><i class="fas fa-newspaper me-2"></i>Latest News</h2>
-                    <p class="text-muted">Stay updated with what's happening at the Makueni county</p>
+                    <p class="text-muted">Stay updated with what's happening at the Makueni county Innovation Hub</p>
                 </div>
                 
                 <?php if(empty($latest_news)): ?>
