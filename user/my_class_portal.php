@@ -301,7 +301,7 @@ $page_title = 'My Classes - Makueni County Innovation Hub';
         }
         
         .amount-paid {
-            background-color: #d4edda;
+            bamnmckground-color: #d4edda;
             color: #155724;
             padding: 5px 10px;
             border-radius: 8px;
