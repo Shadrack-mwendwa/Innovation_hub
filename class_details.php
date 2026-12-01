@@ -77,7 +77,6 @@ if($is_logged_in) {
                             <li><a class="dropdown-item" href="/innovation_hub/register_class.php">View All Classes</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="/innovation_hub/mentors.php">Mentors</a></li>
                     <?php if(isset($_SESSION['user_id'])): ?>
                         <li class="nav-item"><a class="nav-link" href="/innovation_hub/user/dashboard.php">Dashboard</a></li>
                         <li class="nav-item"><a class="nav-link" href="/innovation_hub/logout.php">Logout</a></li>
