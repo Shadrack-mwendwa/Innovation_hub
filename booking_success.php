@@ -105,12 +105,12 @@ $booking = $_SESSION['last_booking'];
         <p class="text-muted">You have successfully secured your event booking</p>
         
         <div class="event-details">
-            <p><strong>📅 Event:</strong> <?php echo htmlspecialchars($booking['event_name'] ?? 'N/A'); ?></p>
-            <p><strong>📆 Date:</strong> <?php echo isset($booking['event_date']) ? date('F d, Y', strtotime($booking['event_date'])) : 'N/A'; ?></p>
-            <p><strong>⏰ Time:</strong> <?php echo date('g:i A', strtotime($booking['start_time'] ?? '10:00')) . ' - ' . date('g:i A', strtotime($booking['end_time'] ?? '17:00')); ?></p>
-            <p><strong>👤 Organizer:</strong> <?php echo htmlspecialchars($booking['organizer_name'] ?? 'N/A'); ?></p>
-            <p><strong>📍 Venue:</strong> Greenpark, Makueni County</p>
-            <p><strong>👥 Expected Guests:</strong> <?php echo $booking['number_of_people'] ?? 0; ?> people</p>
+            <p><strong> Event:</strong> <?php echo htmlspecialchars($booking['event_name'] ?? 'N/A'); ?></p>
+            <p><strong> Date:</strong> <?php echo isset($booking['event_date']) ? date('F d, Y', strtotime($booking['event_date'])) : 'N/A'; ?></p>
+            <p><strong> Time:</strong> <?php echo date('g:i A', strtotime($booking['start_time'] ?? '10:00')) . ' - ' . date('g:i A', strtotime($booking['end_time'] ?? '17:00')); ?></p>
+            <p><strong> Organizer:</strong> <?php echo htmlspecialchars($booking['organizer_name'] ?? 'N/A'); ?></p>
+            <p><strong> Venue:</strong> Greenpark, Makueni County</p>
+            <p><strong> Expected Guests:</strong> <?php echo $booking['number_of_people'] ?? 0; ?> people</p>
         </div>
         
         <div class="booking-code" onclick="copyBookingCode('<?php echo $booking['booking_code'] ?? 'N/A'; ?>')">
